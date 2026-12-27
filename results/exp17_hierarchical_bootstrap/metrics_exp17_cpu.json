@@ -1,0 +1,858 @@
+{
+  "status": "OK",
+  "scope": "exploratory_descriptive_only_no_hypothesis_tests",
+  "utc": "2026-12-17T12:08:14.838248+00:00",
+  "elapsed_seconds": 549.3411932885647,
+  "bootstrap_config": {
+    "B": 1000,
+    "seed": 42,
+    "ci_level": 0.95,
+    "null": "Spatial"
+  },
+  "frozen_check": {
+    "file": "./runs/exp17_cpu/frozen_before.sha256",
+    "n_files": 1105,
+    "all_ok": true
+  },
+  "source_functions": [
+    {
+      "role": "stats15.py (vectors, Frame, verify_frame, ro, stats, compare)",
+      "path": "./exp15/stats15.py",
+      "sha256": "a297284a2a6e2c645a811cdbfa18f1746635b0aa7a45e35c81807bedc7eb6365"
+    },
+    {
+      "role": "common15.py (cohort/constants)",
+      "path": "./exp15/common15.py",
+      "sha256": "ac28dad070fc761456d64481d45ee82114d7c50f331f5fc52be951f2abbe1534"
+    },
+    {
+      "role": "reports15.py (MAP, describe_seeds, LLaVA F3/F4 caller)",
+      "path": "./exp15/reports15.py",
+      "sha256": "26019295d665ae8cace3026c4aefd287aac224d2022689d98b77a38180867e89"
+    },
+    {
+      "role": "x_report15.py (TAGS, InternVL r2_x caller)",
+      "path": "./exp15/x_report15.py",
+      "sha256": "b87450415a3a0d570c8dcb11cf9d067031957afefda250f779eb38fed6601b02"
+    },
+    {
+      "role": "s0_cpu.py (seed-mean image-clustered marginal caller)",
+      "path": "./exp16/s0_cpu.py",
+      "sha256": "533b73facb3a9ad6924820e2ede4da8bb911465fd3234923fd16826c2327242b"
+    }
+  ],
+  "step2_self_check": {
+    "all_passed": true,
+    "published_6_cells": [
+      {
+        "task": "POPE",
+        "condition": "σ32 ×5",
+        "metric": "ExcessAC",
+        "expected": {
+          "est": 0.98,
+          "lo": 0.37,
+          "hi": 1.59
+        },
+        "got_rounded": {
+          "est": 0.98,
+          "lo": 0.37,
+          "hi": 1.59
+        },
+        "match": true,
+        "cell": {
+          "seeds": [
+            "gauss_sigma32_cc",
+            "sigma32_s1",
+            "sigma32_s2",
+            "sigma32_s3",
+            "sigma32_s4"
+          ],
+          "per_seed_pp": [
+            0.996282527881041,
+            1.3234200743494426,
+            0.8921933085501859,
+            0.6245353159851302,
+            1.0706319702602232
+          ],
+          "min_pp": 0.6245353159851302,
+          "max_pp": 1.3234200743494426,
+          "mean_pp": 0.9814126394052045,
+          "n_items": 1800,
+          "n_images": 300,
+          "U": 1345,
+          "u_images": 300,
+          "image_clustered": {
+            "est": 0.9814126394052045,
+            "lo": 0.36570061225035433,
+            "hi": 1.5935426343868155,
+            "valid": 1000
+          },
+          "hierarchical": {
+            "est": 0.9814126394052045,
+            "lo": 0.23300536154180568,
+            "hi": 1.7021741564765585,
+            "valid": 1000
+          },
+          "width_ratio_hier_over_img": 1.1965454581676394
+        }
+      },
+      {
+        "task": "POPE",
+        "condition": "σ32 ×5",
+        "metric": "Interaction",
+        "expected": {
+          "est": -0.46,
+          "lo": -1.07,
+          "hi": 0.22
+        },
+        "got_rounded": {
+          "est": -0.46,
+          "lo": -1.07,
+          "hi": 0.22
+        },
+        "match": true,
+        "cell": {
+          "seeds": [
+            "gauss_sigma32_cc",
+            "sigma32_s1",
+            "sigma32_s2",
+            "sigma32_s3",
+            "sigma32_s4"
+          ],
+          "per_seed_pp": [
+            -0.07434944237918231,
+            -0.5353159851301115,
+            -0.7286245353159851,
+            -0.550185873605948,
+            -0.3866171003717473
+          ],
+          "min_pp": -0.7286245353159851,
+          "max_pp": -0.07434944237918231,
+          "mean_pp": -0.45501858736059486,
+          "n_items": 1800,
+          "n_images": 300,
+          "U": 1345,
+          "u_images": 300,
+          "image_clustered": {
+            "est": -0.45501858736059486,
+            "lo": -1.0745621895376611,
+            "hi": 0.21578849680712348,
+            "valid": 1000
+          },
+          "hierarchical": {
+            "est": -0.4550185873605948,
+            "lo": -1.1722074042462396,
+            "hi": 0.30908748380229795,
+            "valid": 1000
+          },
+          "width_ratio_hier_over_img": 1.1479785330642527
+        }
+      },
+      {
+        "task": "POPE",
+        "condition": "PGD-vis ×3",
+        "metric": "ExcessAC",
+        "expected": {
+          "est": 2.0,
+          "lo": 1.24,
+          "hi": 2.81
+        },
+        "got_rounded": {
+          "est": 2.0,
+          "lo": 1.24,
+          "hi": 2.81
+        },
+        "match": true,
+        "cell": {
+          "seeds": [
+            "pgd_vis_eps4_cc",
+            "pgd_p1",
+            "pgd_p2"
+          ],
+          "per_seed_pp": [
+            1.5910780669144986,
+            1.7546468401486988,
+            2.661710037174721
+          ],
+          "min_pp": 1.5910780669144986,
+          "max_pp": 2.661710037174721,
+          "mean_pp": 2.002478314745973,
+          "n_items": 1800,
+          "n_images": 300,
+          "U": 1345,
+          "u_images": 300,
+          "image_clustered": {
+            "est": 2.002478314745973,
+            "lo": 1.236289645118009,
+            "hi": 2.813804888152444,
+            "valid": 1000
+          },
+          "hierarchical": {
+            "est": 2.002478314745973,
+            "lo": 0.9849036183718246,
+            "hi": 3.1724500471508614,
+            "valid": 1000
+          },
+          "width_ratio_hier_over_img": 1.3867038296068535
+        }
+      },
+      {
+        "task": "GQA",
+        "condition": "σ32 ×5",
+        "metric": "ExcessAC",
+        "expected": {
+          "est": 0.21,
+          "lo": -0.42,
+          "hi": 0.86
+        },
+        "got_rounded": {
+          "est": 0.21,
+          "lo": -0.42,
+          "hi": 0.86
+        },
+        "match": true,
+        "cell": {
+          "seeds": [
+            "gauss_sigma32_cc",
+            "sigma32_s1",
+            "sigma32_s2",
+            "sigma32_s3",
+            "sigma32_s4"
+          ],
+          "per_seed_pp": [
+            -0.5540661304736371,
+            0.23235031277926751,
+            1.1905876939679963e-16,
+            0.6434316353887402,
+            0.7327971403038428
+          ],
+          "min_pp": -0.5540661304736371,
+          "max_pp": 0.7327971403038428,
+          "mean_pp": 0.21090259159964272,
+          "n_items": 1722,
+          "n_images": 300,
+          "U": 1119,
+          "u_images": 300,
+          "image_clustered": {
+            "est": 0.21090259159964272,
+            "lo": -0.42053279087107315,
+            "hi": 0.8600554203286515,
+            "valid": 1000
+          },
+          "hierarchical": {
+            "est": 0.21090259159964272,
+            "lo": -0.7522749189094408,
+            "hi": 1.0483598710623627,
+            "valid": 1000
+          },
+          "width_ratio_hier_over_img": 1.406099770577203
+        }
+      },
+      {
+        "task": "GQA",
+        "condition": "PGD-vis ×3",
+        "metric": "Interaction",
+        "expected": {
+          "est": 1.02,
+          "lo": 0.1,
+          "hi": 1.96
+        },
+        "got_rounded": {
+          "est": 1.02,
+          "lo": 0.1,
+          "hi": 1.96
+        },
+        "match": true,
+        "cell": {
+          "seeds": [
+            "pgd_vis_eps4_cc",
+            "pgd_p1",
+            "pgd_p2"
+          ],
+          "per_seed_pp": [
+            2.0196604110813228,
+            0.6970509383378015,
+            0.3395889186773906
+          ],
+          "min_pp": 0.3395889186773906,
+          "max_pp": 2.0196604110813228,
+          "mean_pp": 1.0187667560321716,
+          "n_items": 1722,
+          "n_images": 300,
+          "U": 1119,
+          "u_images": 300,
+          "image_clustered": {
+            "est": 1.0187667560321716,
+            "lo": 0.09887692058871096,
+            "hi": 1.9550718149690216,
+            "valid": 1000
+          },
+          "hierarchical": {
+            "est": 1.0187667560321718,
+            "lo": -0.45979747374981134,
+            "hi": 2.612013130484187,
+            "valid": 1000
+          },
+          "width_ratio_hier_over_img": 1.6548965916962726
+        }
+      },
+      {
+        "task": "GQA",
+        "condition": "σ32 ×5",
+        "metric": "Interaction",
+        "expected": {
+          "est": 0.63,
+          "lo": -0.13,
+          "hi": 1.45
+        },
+        "got_rounded": {
+          "est": 0.63,
+          "lo": -0.13,
+          "hi": 1.45
+        },
+        "match": true,
+        "cell": {
+          "seeds": [
+            "gauss_sigma32_cc",
+            "sigma32_s1",
+            "sigma32_s2",
+            "sigma32_s3",
+            "sigma32_s4"
+          ],
+          "per_seed_pp": [
+            1.876675603217158,
+            0.8579088471849863,
+            -0.08936550491510305,
+            -0.5183199285075961,
+            1.0187667560321716
+          ],
+          "min_pp": -0.5183199285075961,
+          "max_pp": 1.876675603217158,
+          "mean_pp": 0.6291331546023234,
+          "n_items": 1722,
+          "n_images": 300,
+          "U": 1119,
+          "u_images": 300,
+          "image_clustered": {
+            "est": 0.6291331546023234,
+            "lo": -0.1288167452529629,
+            "hi": 1.4548107272678916,
+            "valid": 1000
+          },
+          "hierarchical": {
+            "est": 0.6291331546023233,
+            "lo": -0.4131224094725721,
+            "hi": 1.9197216770740404,
+            "valid": 1000
+          },
+          "width_ratio_hier_over_img": 1.4731015513598902
+        }
+      }
+    ],
+    "seed_spread_checks": [
+      {
+        "label": "POPE σ32 Spatial Excess",
+        "seeds": [
+          "gauss_sigma32_cc",
+          "sigma32_s1",
+          "sigma32_s2",
+          "sigma32_s3",
+          "sigma32_s4"
+        ],
+        "expected": [
+          0.92,
+          0.79,
+          0.16,
+          0.07,
+          0.68
+        ],
+        "metrics_r1": [
+          0.92,
+          0.79,
+          0.16,
+          0.07,
+          0.68
+        ],
+        "got": [
+          0.92,
+          0.79,
+          0.16,
+          0.07,
+          0.68
+        ],
+        "match": true
+      },
+      {
+        "label": "GQA σ32 Spatial Excess",
+        "seeds": [
+          "gauss_sigma32_cc",
+          "sigma32_s1",
+          "sigma32_s2",
+          "sigma32_s3",
+          "sigma32_s4"
+        ],
+        "expected": [
+          1.32,
+          1.09,
+          -0.09,
+          0.13,
+          1.75
+        ],
+        "metrics_r1": [
+          1.32,
+          1.09,
+          -0.09,
+          0.13,
+          1.75
+        ],
+        "got": [
+          1.32,
+          1.09,
+          -0.09,
+          0.13,
+          1.75
+        ],
+        "match": true
+      }
+    ]
+  },
+  "step3_target_7_cells": [
+    {
+      "model_task": "LLaVA-1.5 · POPE (k=144)",
+      "condition": "σ32 ×5",
+      "metric": "Spatial Excess",
+      "expected_mean_pp": 0.52,
+      "got_mean_exact_pp": 0.5263940520446098,
+      "got_mean_rounded_pp": 0.53,
+      "mean_of_rounded2_seeds_pp": 0.524,
+      "mean_of_rounded2_seeds_rounded_pp": 0.52,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "sanity_exact_match": false,
+      "sanity_rounded2_mean_match": true,
+      "cell": {
+        "seeds": [
+          "gauss_sigma32_cc",
+          "sigma32_s1",
+          "sigma32_s2",
+          "sigma32_s3",
+          "sigma32_s4"
+        ],
+        "per_seed_pp": [
+          0.9219330855018587,
+          0.788104089219331,
+          0.16356877323420083,
+          0.07434944237918228,
+          0.6840148698884759
+        ],
+        "min_pp": 0.07434944237918228,
+        "max_pp": 0.9219330855018587,
+        "mean_pp": 0.5263940520446098,
+        "n_items": 1800,
+        "n_images": 300,
+        "U": 1345,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 0.5263940520446098,
+          "lo": -0.04707523421482875,
+          "hi": 1.1017458204869566,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 0.5263940520446097,
+          "lo": -0.18214108701774143,
+          "hi": 1.2636071821923367,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.2584625458360614
+      }
+    },
+    {
+      "model_task": "LLaVA-1.5 · POPE (k=144)",
+      "condition": "PGD-vis ×3",
+      "metric": "Spatial Excess",
+      "expected_mean_pp": 1.3,
+      "got_mean_exact_pp": 1.2986369268897153,
+      "got_mean_rounded_pp": 1.3,
+      "mean_of_rounded2_seeds_pp": 1.2966666666666666,
+      "mean_of_rounded2_seeds_rounded_pp": 1.3,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "sanity_exact_match": true,
+      "sanity_rounded2_mean_match": true,
+      "cell": {
+        "seeds": [
+          "pgd_vis_eps4_cc",
+          "pgd_p1",
+          "pgd_p2"
+        ],
+        "per_seed_pp": [
+          1.2639405204460967,
+          0.9814126394052047,
+          1.650557620817844
+        ],
+        "min_pp": 0.9814126394052047,
+        "max_pp": 1.650557620817844,
+        "mean_pp": 1.2986369268897153,
+        "n_items": 1800,
+        "n_images": 300,
+        "U": 1345,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 1.2986369268897153,
+          "lo": 0.5740409925928401,
+          "hi": 1.977985489105992,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 1.2986369268897153,
+          "lo": 0.43748384210003005,
+          "hi": 2.242145717145718,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.2854225217077748
+      }
+    },
+    {
+      "model_task": "LLaVA-1.5 · GQA (k=144)",
+      "condition": "σ32 ×5",
+      "metric": "Spatial Excess",
+      "expected_mean_pp": 0.84,
+      "got_mean_exact_pp": 0.8400357462019663,
+      "got_mean_rounded_pp": 0.84,
+      "mean_of_rounded2_seeds_pp": 0.8400000000000001,
+      "mean_of_rounded2_seeds_rounded_pp": 0.84,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "sanity_exact_match": true,
+      "sanity_rounded2_mean_match": true,
+      "cell": {
+        "seeds": [
+          "gauss_sigma32_cc",
+          "sigma32_s1",
+          "sigma32_s2",
+          "sigma32_s3",
+          "sigma32_s4"
+        ],
+        "per_seed_pp": [
+          1.322609472743521,
+          1.090259159964254,
+          -0.08936550491510259,
+          0.1251117068811439,
+          1.7515638963360145
+        ],
+        "min_pp": -0.08936550491510259,
+        "max_pp": 1.7515638963360145,
+        "mean_pp": 0.8400357462019663,
+        "n_items": 1722,
+        "n_images": 300,
+        "U": 1119,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 0.8400357462019663,
+          "lo": 0.1396268417680975,
+          "hi": 1.5750372731201383,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 0.8400357462019661,
+          "lo": -0.13947824124087008,
+          "hi": 1.962823421306709,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.4645996828707595
+      }
+    },
+    {
+      "model_task": "LLaVA-1.5 · GQA (k=144)",
+      "condition": "PGD-vis ×3",
+      "metric": "Spatial Excess",
+      "expected_mean_pp": 1.21,
+      "got_mean_exact_pp": 1.2034554661900505,
+      "got_mean_rounded_pp": 1.2,
+      "mean_of_rounded2_seeds_pp": 1.2066666666666668,
+      "mean_of_rounded2_seeds_rounded_pp": 1.21,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "sanity_exact_match": false,
+      "sanity_rounded2_mean_match": true,
+      "cell": {
+        "seeds": [
+          "pgd_vis_eps4_cc",
+          "pgd_p1",
+          "pgd_p2"
+        ],
+        "per_seed_pp": [
+          2.037533512064343,
+          0.7864164432529045,
+          0.7864164432529044
+        ],
+        "min_pp": 0.7864164432529044,
+        "max_pp": 2.037533512064343,
+        "mean_pp": 1.2034554661900505,
+        "n_items": 1722,
+        "n_images": 300,
+        "U": 1119,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 1.2034554661900505,
+          "lo": 0.32865206688736115,
+          "hi": 2.1647398956657398,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 1.2034554661900505,
+          "lo": 0.07116739763269748,
+          "hi": 2.457191304366019,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.2995151263111617
+      }
+    },
+    {
+      "model_task": "InternVL3.5-8B · POPE (64/256)",
+      "condition": "σ32 ×3",
+      "metric": "Spatial Excess",
+      "expected_mean_pp": 0.51,
+      "got_mean_exact_pp": 0.5080352514256092,
+      "got_mean_rounded_pp": 0.51,
+      "mean_of_rounded2_seeds_pp": 0.5066666666666667,
+      "mean_of_rounded2_seeds_rounded_pp": 0.51,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "sanity_exact_match": true,
+      "sanity_rounded2_mean_match": true,
+      "cell": {
+        "seeds": [
+          "gauss_sigma32",
+          "gauss_sigma32_s1",
+          "gauss_sigma32_s2"
+        ],
+        "per_seed_pp": [
+          0.5443234836702956,
+          0.3110419906687404,
+          0.6687402799377917
+        ],
+        "min_pp": 0.3110419906687404,
+        "max_pp": 0.6687402799377917,
+        "mean_pp": 0.5080352514256092,
+        "n_items": 1800,
+        "n_images": 300,
+        "U": 1286,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 0.5080352514256092,
+          "lo": -0.1080409343688788,
+          "hi": 1.1280064988279044,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 0.5080352514256092,
+          "lo": -0.24055636375353856,
+          "hi": 1.2445445877687737,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.2014918777683177
+      }
+    },
+    {
+      "model_task": "InternVL3.5-8B · POPE (64/256)",
+      "condition": "σ32 ×3",
+      "metric": "Spatial ExcessAC",
+      "expected_mean_pp": 0.01,
+      "got_mean_exact_pp": 0.015552099533437214,
+      "got_mean_rounded_pp": 0.02,
+      "mean_of_rounded2_seeds_pp": 0.013333333333333327,
+      "mean_of_rounded2_seeds_rounded_pp": 0.01,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "sanity_exact_match": false,
+      "sanity_rounded2_mean_match": true,
+      "cell": {
+        "seeds": [
+          "gauss_sigma32",
+          "gauss_sigma32_s1",
+          "gauss_sigma32_s2"
+        ],
+        "per_seed_pp": [
+          -0.3265940902021773,
+          0.24883359253499246,
+          0.12441679626749633
+        ],
+        "min_pp": -0.3265940902021773,
+        "max_pp": 0.24883359253499246,
+        "mean_pp": 0.015552099533437214,
+        "n_items": 1800,
+        "n_images": 300,
+        "U": 1286,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 0.015552099533437214,
+          "lo": -0.7027040172941807,
+          "hi": 0.6799908039266358,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 0.015552099533437178,
+          "lo": -0.8365608055770715,
+          "hi": 0.8456115063953378,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.216589724757323
+      }
+    },
+    {
+      "model_task": "InternVL3.5-8B · POPE (64/256)",
+      "condition": "σ32 ×3",
+      "metric": "Spatial Interaction",
+      "expected_mean_pp": 0.49,
+      "got_mean_exact_pp": 0.49248315189217207,
+      "got_mean_rounded_pp": 0.49,
+      "mean_of_rounded2_seeds_pp": 0.49,
+      "mean_of_rounded2_seeds_rounded_pp": 0.49,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "sanity_exact_match": true,
+      "sanity_rounded2_mean_match": true,
+      "cell": {
+        "seeds": [
+          "gauss_sigma32",
+          "gauss_sigma32_s1",
+          "gauss_sigma32_s2"
+        ],
+        "per_seed_pp": [
+          0.8709175738724727,
+          0.06220839813374804,
+          0.5443234836702954
+        ],
+        "min_pp": 0.06220839813374804,
+        "max_pp": 0.8709175738724727,
+        "mean_pp": 0.49248315189217207,
+        "n_items": 1800,
+        "n_images": 300,
+        "U": 1286,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 0.49248315189217207,
+          "lo": -0.27938787600810305,
+          "hi": 1.250215966571549,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 0.492483151892172,
+          "lo": -0.5389862844873934,
+          "hi": 1.4318916797488215,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.2884891560630243
+      }
+    }
+  ],
+  "step3_double_rounding_audit": [
+    {
+      "model_task": "LLaVA-1.5 · POPE (k=144)",
+      "condition": "σ32 ×5",
+      "metric": "Spatial Excess",
+      "expected_pp": 0.52,
+      "exact_mean_pp": 0.5263940520446098,
+      "exact_mean_rounded2_pp": 0.53,
+      "mean_of_rounded2_seeds_pp": 0.524,
+      "mean_of_rounded2_seeds_rounded2_pp": 0.52,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "cause": "double_rounding_of_2dp_per_seed_estimates"
+    },
+    {
+      "model_task": "LLaVA-1.5 · GQA (k=144)",
+      "condition": "PGD-vis ×3",
+      "metric": "Spatial Excess",
+      "expected_pp": 1.21,
+      "exact_mean_pp": 1.2034554661900505,
+      "exact_mean_rounded2_pp": 1.2,
+      "mean_of_rounded2_seeds_pp": 1.2066666666666668,
+      "mean_of_rounded2_seeds_rounded2_pp": 1.21,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "cause": "double_rounding_of_2dp_per_seed_estimates"
+    },
+    {
+      "model_task": "InternVL3.5-8B · POPE (64/256)",
+      "condition": "σ32 ×3",
+      "metric": "Spatial ExcessAC",
+      "expected_pp": 0.01,
+      "exact_mean_pp": 0.015552099533437214,
+      "exact_mean_rounded2_pp": 0.02,
+      "mean_of_rounded2_seeds_pp": 0.013333333333333327,
+      "mean_of_rounded2_seeds_rounded2_pp": 0.01,
+      "max_per_seed_diff_vs_exp15_json": 0.0,
+      "cause": "double_rounding_of_2dp_per_seed_estimates"
+    }
+  ],
+  "step3_extra_table6_2_cells": [
+    {
+      "model_task": "LLaVA-1.5 · POPE (k=144)",
+      "condition": "PGD-vis ×3",
+      "metric": "Spatial Interaction",
+      "cell": {
+        "seeds": [
+          "pgd_vis_eps4_cc",
+          "pgd_p1",
+          "pgd_p2"
+        ],
+        "per_seed_pp": [
+          -0.32713754646840154,
+          -0.7732342007434946,
+          -1.0111524163568775
+        ],
+        "min_pp": -1.0111524163568775,
+        "max_pp": -0.32713754646840154,
+        "mean_pp": -0.7038413878562579,
+        "n_items": 1800,
+        "n_images": 300,
+        "U": 1345,
+        "u_images": 300,
+        "image_clustered": {
+          "est": -0.7038413878562579,
+          "lo": -1.6753414151158719,
+          "hi": 0.2202540307076109,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": -0.7038413878562579,
+          "lo": -1.8922741310491498,
+          "hi": 0.4211631549241018,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.220427750589077
+      }
+    },
+    {
+      "model_task": "LLaVA-1.5 · GQA (k=144)",
+      "condition": "PGD-vis ×3",
+      "metric": "Spatial ExcessAC",
+      "cell": {
+        "seeds": [
+          "pgd_vis_eps4_cc",
+          "pgd_p1",
+          "pgd_p2"
+        ],
+        "per_seed_pp": [
+          0.017873100983020848,
+          0.08936550491510296,
+          0.4468275245755139
+        ],
+        "min_pp": 0.017873100983020848,
+        "max_pp": 0.4468275245755139,
+        "mean_pp": 0.18468871015787924,
+        "n_items": 1722,
+        "n_images": 300,
+        "U": 1119,
+        "u_images": 300,
+        "image_clustered": {
+          "est": 0.18468871015787924,
+          "lo": -0.4875655501612377,
+          "hi": 0.8489710784115806,
+          "valid": 1000
+        },
+        "hierarchical": {
+          "est": 0.18468871015787924,
+          "lo": -0.6939966063599797,
+          "hi": 1.0414461937745736,
+          "valid": 1000
+        },
+        "width_ratio_hier_over_img": 1.298462580848005
+      }
+    }
+  ]
+}

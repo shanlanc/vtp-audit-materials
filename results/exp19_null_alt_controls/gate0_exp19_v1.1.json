@@ -1,0 +1,59 @@
+{
+  "prereg_version": "PREREG_exp19_v1.1",
+  "v1_0_check2_passed": false,
+  "v1_0_check2_mean_swap_frac": 0.22213273195876287,
+  "fixed_sdpa_backend": "FLASH_ATTENTION",
+  "same_backend_as_v1_0_gate0": true,
+  "n_images": 97,
+  "elapsed_s": 33.64784002304077,
+  "check2_v1_1_a_core_vs_vtc_official": {
+    "exact_matches": 97,
+    "n_images": 97,
+    "match_rate": 1.0,
+    "pass": true
+  },
+  "check2_v1_1_b_repeat_determinism": {
+    "exact_matches": 97,
+    "n_images": 97,
+    "match_rate": 1.0,
+    "fixed_sdpa_backend": "FLASH_ATTENTION",
+    "pass": true
+  },
+  "check2_v1_1_c_sensitivity_records": {
+    "n_images": 97,
+    "pub_vs_local_flash_swap_frac": {
+      "mean": 0.22213273195876287,
+      "median": 0.22916666666666666,
+      "max": 0.5260416666666666,
+      "min": 0.0
+    },
+    "local_flash_vs_math_swap_frac": {
+      "mean": 0.22857603092783504,
+      "median": 0.21875,
+      "max": 0.546875,
+      "min": 0.0
+    },
+    "min_pairwise_cosdist_ratio_pub_over_local": {
+      "mean": 0.9833149715250095,
+      "median": 0.9932185757348964,
+      "max": 1.028887762361595,
+      "min": 0.8225448035873992
+    },
+    "note_on_v1_0_vs_diagnostic_sample": "The earlier 22.21% figure came from all 97 unique stratified 4-benchmark images in Gate 0 Check 2, whereas the earlier quick 4-backend diagnostic (13.8%-19.1%) used only the first 12 ChartQA images (elig.drop_duplicates('uid').head(12)). All (c) numbers above are computed on the exact same 97 images."
+  },
+  "reused_v1_0_checks": {
+    "check1_replay_pass": true,
+    "check3_grad_pathway_pass": true,
+    "check4_importance_pass": true,
+    "check5_swap_match_50_pass": true,
+    "importance_method": "grad",
+    "timing_benchmark_5": {
+      "sec_per_answer": 0.07671356201171875,
+      "sec_per_importance": 0.09583578109741211,
+      "sec_per_attack_100steps": 3.35844464302063,
+      "extrapolated_stage_A_hours": 2.3419742138067883,
+      "extrapolated_stage_B_hours": 0.675692071557045
+    }
+  },
+  "all_pass": true
+}

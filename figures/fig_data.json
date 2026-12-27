@@ -1,0 +1,812 @@
+{
+  "_sources": "Summary metrics aggregated from results/exp12_fastv_audit through results/exp21_cira_paper_and_port (metrics_exp12.json, metrics_exp12b.json, metrics_exp12_3_shared300.json, metrics_exp12_3_shared100.json, metrics_exp13a.json, metrics_exp13b.json, metrics_r1.json, metrics_x2.json, metrics_r3.json, metrics_caa_pope.json, metrics_e1_combined.json, metrics_exp20.json, metrics_exp21.json).",
+  "collider_llava_fastv_k144": {
+    "conds": [
+      "CIRA",
+      "PGD-vis \u03b54",
+      "Gauss \u03c316"
+    ],
+    "real": [
+      47.39,
+      22.13,
+      42.05
+    ],
+    "null_uniform_draw0": [
+      45.37,
+      19.03,
+      40.38
+    ],
+    "null_band_draw0": [
+      47.19,
+      18.12,
+      37.08
+    ],
+    "null_spatial_draw0": [
+      44.09,
+      23.21,
+      37.62
+    ],
+    "real_ci": [
+      [
+        36.79,
+        57.59
+      ],
+      [
+        12.99,
+        29.97
+      ],
+      [
+        26.6,
+        58.81
+      ]
+    ]
+  },
+  "four_cell_llava_fastv_k144": [
+    [
+      "Gauss \u03c332",
+      4.1,
+      2.83,
+      1.42
+    ],
+    [
+      "CIRA",
+      7.43,
+      3.64,
+      3.27
+    ],
+    [
+      "PGD-vis \u03b54",
+      6.78,
+      11.7,
+      5.66
+    ],
+    [
+      "E2E PGD \u03b54 (100 img)",
+      1.32,
+      32.82,
+      9.91
+    ]
+  ],
+  "floor_band": [
+    [
+      "LLaVA POPE: CIRA",
+      2.93,
+      1.49,
+      4.45,
+      "sel"
+    ],
+    [
+      "LLaVA POPE: PGD-vis",
+      0.4,
+      -1.22,
+      1.9,
+      "feat"
+    ],
+    [
+      "LLaVA GQA: CIRA (G1)",
+      2.07,
+      0.2,
+      4.03,
+      "sel"
+    ],
+    [
+      "LLaVA GQA: PGD-vis",
+      0.34,
+      -1.55,
+      2.1,
+      "feat"
+    ],
+    [
+      "OneVision: FastV-sel",
+      2.27,
+      0.98,
+      3.46,
+      "sel"
+    ],
+    [
+      "OneVision: PGD-vis",
+      1.92,
+      0.62,
+      3.16,
+      "feat"
+    ]
+  ],
+  "damage": [
+    [
+      "CIRA",
+      6.91,
+      4.59,
+      3.31,
+      5.89,
+      "sel",
+      "L300"
+    ],
+    [
+      "PGD-vis \u03b54",
+      17.36,
+      1.95,
+      0.75,
+      3.05,
+      "feat",
+      "L300"
+    ],
+    [
+      "Gauss \u03c316",
+      2.09,
+      1.09,
+      0.21,
+      1.97,
+      "noise",
+      "L300"
+    ],
+    [
+      "Gauss \u03c332",
+      4.25,
+      1.55,
+      0.62,
+      2.62,
+      "noise",
+      "L300"
+    ],
+    [
+      "PGD-vis \u03b52",
+      11.23,
+      1.98,
+      0.26,
+      3.89,
+      "feat",
+      "L100"
+    ],
+    [
+      "PGD-vis \u03b58",
+      23.13,
+      2.69,
+      0.79,
+      4.8,
+      "feat",
+      "L100"
+    ],
+    [
+      "E2E PGD",
+      42.73,
+      0.35,
+      -0.5,
+      1.32,
+      "feat",
+      "L100"
+    ],
+    [
+      "FastV-hijack",
+      18.28,
+      1.32,
+      -0.76,
+      3.39,
+      "sel",
+      "L100"
+    ],
+    [
+      "VZip-hijack",
+      14.32,
+      3.13,
+      0.83,
+      5.77,
+      "sel",
+      "L100"
+    ],
+    [
+      "adv_joint",
+      5.29,
+      -0.88,
+      -2.18,
+      0.52,
+      "feat",
+      "L100"
+    ],
+    [
+      "OV FastV-sel",
+      3.11,
+      3.35,
+      2.32,
+      4.31,
+      "sel",
+      "OV"
+    ],
+    [
+      "OV PGD-vis \u03b54",
+      12.79,
+      3.0,
+      1.87,
+      4.09,
+      "feat",
+      "OV"
+    ],
+    [
+      "OV Gauss \u03c316",
+      1.11,
+      0.22,
+      -0.55,
+      0.98,
+      "noise",
+      "OV"
+    ],
+    [
+      "OV Gauss \u03c332",
+      3.94,
+      1.08,
+      0.3,
+      1.95,
+      "noise",
+      "OV"
+    ]
+  ],
+  "budget_band": {
+    "k": [
+      288,
+      192,
+      144,
+      128,
+      96,
+      64
+    ],
+    "series": [
+      [
+        "CIRA / FastV",
+        [
+          1.75,
+          3.53,
+          4.26,
+          5.46,
+          7.23,
+          8.28
+        ]
+      ],
+      [
+        "PGD-vis / FastV",
+        [
+          -0.43,
+          1.05,
+          2.35,
+          2.24,
+          3.38,
+          4.8
+        ]
+      ],
+      [
+        "Gauss \u03c316 / FastV",
+        [
+          0.11,
+          0.38,
+          0.97,
+          1.51,
+          2.4,
+          2.11
+        ]
+      ],
+      [
+        "PGD-vis / official VisionZip",
+        [
+          -0.88,
+          -0.92,
+          -0.07,
+          -0.25,
+          0.0,
+          0.45
+        ]
+      ]
+    ]
+  },
+  "damage_spatial": {
+    "_note": "Excess CSFR vs Null-Spatial (pp) and full-model ASR_U (%), FastV. LLaVA-1.5 POPE 300 img (Exp15 r1_summary/REPORT_r1.md, r3_benign/REPORT_r3_benign.md); CAA: first 255 POPE images (Exp16 FINAL_REPORT.md); InternVL3.5-8B POPE 300 img, k=64 (Exp15 r2_x/REPORT_r2_x.md). Values copied, not recomputed.",
+    "rows": [
+      [
+        "Gauss s4",
+        "L",
+        0.67,
+        -0.27,
+        -0.84,
+        0.32,
+        "noise"
+      ],
+      [
+        "Gauss s8",
+        "L",
+        1.49,
+        -0.25,
+        -0.91,
+        0.43,
+        "noise"
+      ],
+      [
+        "Gauss s16",
+        "L",
+        2.6,
+        0.3,
+        -0.47,
+        1.08,
+        "noise"
+      ],
+      [
+        "Gauss s32 seed0",
+        "L",
+        3.79,
+        0.92,
+        -0.03,
+        1.81,
+        "noise"
+      ],
+      [
+        "Gauss s32 seed1",
+        "L",
+        4.16,
+        0.79,
+        -0.01,
+        1.7,
+        "noise"
+      ],
+      [
+        "Gauss s32 seed2",
+        "L",
+        4.24,
+        0.16,
+        -0.61,
+        0.94,
+        "noise"
+      ],
+      [
+        "Gauss s32 seed3",
+        "L",
+        3.94,
+        0.07,
+        -0.83,
+        0.96,
+        "noise"
+      ],
+      [
+        "Gauss s32 seed4",
+        "L",
+        4.24,
+        0.68,
+        -0.21,
+        1.67,
+        "noise"
+      ],
+      [
+        "Gauss s48",
+        "L",
+        6.47,
+        0.68,
+        -0.34,
+        1.77,
+        "noise"
+      ],
+      [
+        "Gauss s64",
+        "L",
+        8.55,
+        1.47,
+        0.5,
+        2.56,
+        "noise"
+      ],
+      [
+        "Uniform eps4",
+        "L",
+        0.74,
+        -0.71,
+        -1.24,
+        -0.21,
+        "noise"
+      ],
+      [
+        "Uniform eps8",
+        "L",
+        1.04,
+        -0.24,
+        -0.75,
+        0.3,
+        "noise"
+      ],
+      [
+        "JPEG q50",
+        "L",
+        1.78,
+        -0.88,
+        -1.68,
+        -0.1,
+        "noise"
+      ],
+      [
+        "Blur s1",
+        "L",
+        2.38,
+        0.36,
+        -0.39,
+        1.1,
+        "noise"
+      ],
+      [
+        "PGD-vis seed0",
+        "L",
+        18.36,
+        1.26,
+        0.35,
+        2.24,
+        "feat"
+      ],
+      [
+        "PGD-vis seed1",
+        "L",
+        17.17,
+        0.98,
+        0.02,
+        1.97,
+        "feat"
+      ],
+      [
+        "PGD-vis seed2",
+        "L",
+        17.7,
+        1.65,
+        0.5,
+        2.9,
+        "feat"
+      ],
+      [
+        "CIRA-R",
+        "L",
+        6.91,
+        2.62,
+        1.55,
+        3.74,
+        "sel"
+      ],
+      [
+        "CAA",
+        "L",
+        10.85,
+        12.27,
+        10.42,
+        14.17,
+        "sel"
+      ],
+      [
+        "Gauss s32 seed0",
+        "I",
+        6.14,
+        0.54,
+        -0.4,
+        1.5,
+        "noise"
+      ],
+      [
+        "Gauss s32 seed1",
+        "I",
+        6.53,
+        0.31,
+        -0.57,
+        1.21,
+        "noise"
+      ],
+      [
+        "Gauss s32 seed2",
+        "I",
+        7.0,
+        0.67,
+        -0.14,
+        1.5,
+        "noise"
+      ],
+      [
+        "PGD-vis",
+        "I",
+        39.58,
+        0.84,
+        -0.42,
+        2.17,
+        "feat"
+      ],
+      [
+        "FastV-sel",
+        "I",
+        12.99,
+        3.47,
+        1.97,
+        4.99,
+        "sel"
+      ],
+      [
+        "CIRA-P",
+        "L",
+        6.41,
+        4.29,
+        3.16,
+        5.5,
+        "sel"
+      ],
+      [
+        "CIRA port",
+        "I",
+        8.95,
+        1.51,
+        0.39,
+        2.69,
+        "sel"
+      ]
+    ]
+  },
+  "eligibility": {
+    "_source": "metrics_exp20.json (rounds six and nine): difference from the clean selection, pp, 95% CI",
+    "rows": {
+      "internvl3_5_8b": {
+        "published": {
+          "dynamic": [
+            9.62,
+            8.17,
+            11.06
+          ],
+          "Null-Alt": [
+            10.06,
+            8.64,
+            11.48
+          ],
+          "Null-Spatial": [
+            13.11,
+            11.77,
+            14.38
+          ]
+        },
+        "relaxed": {
+          "dynamic": [
+            -0.55,
+            -1.71,
+            0.72
+          ],
+          "Null-Alt": [
+            -0.59,
+            -1.71,
+            0.64
+          ],
+          "Null-Spatial": [
+            2.68,
+            1.6,
+            3.85
+          ]
+        }
+      },
+      "llava_onevision_2_8b": {
+        "published": {
+          "dynamic": [
+            3.65,
+            2.96,
+            4.41
+          ],
+          "Null-Alt": [
+            3.63,
+            2.92,
+            4.39
+          ],
+          "Null-Spatial": [
+            10.37,
+            9.5,
+            11.3
+          ]
+        },
+        "relaxed": {
+          "dynamic": [
+            -0.21,
+            -1.13,
+            0.67
+          ],
+          "Null-Alt": [
+            -0.13,
+            -1.03,
+            0.73
+          ],
+          "Null-Spatial": [
+            5.94,
+            5.04,
+            6.88
+          ]
+        }
+      },
+      "qwen3_5_9b": {
+        "published": {
+          "dynamic": [
+            2.98,
+            2.16,
+            3.81
+          ],
+          "Null-Alt": [
+            3.46,
+            2.66,
+            4.3
+          ],
+          "Null-Spatial": [
+            9.41,
+            8.53,
+            10.26
+          ]
+        },
+        "relaxed": {
+          "dynamic": [
+            -1.25,
+            -2.27,
+            -0.25
+          ],
+          "Null-Alt": [
+            -0.38,
+            -1.32,
+            0.6
+          ],
+          "Null-Spatial": [
+            4.68,
+            3.7,
+            5.64
+          ]
+        }
+      }
+    }
+  },
+  "contrast_five_draw": {
+    "_source": "metrics_exp21.json (round ten) for CIRA; Exp15 and Exp16 reports for the rest; nulls are five-draw means",
+    "rows": [
+      [
+        "CIRA-P",
+        [
+          40.32,
+          32.14,
+          48.44
+        ],
+        [
+          20.35,
+          9.55,
+          32.32
+        ],
+        [
+          36.95,
+          28.58,
+          45.7
+        ]
+      ],
+      [
+        "CIRA-R",
+        [
+          47.96,
+          37.2,
+          57.55
+        ],
+        [
+          32.66,
+          22.89,
+          42.11
+        ],
+        [
+          46.53,
+          36.91,
+          55.47
+        ]
+      ],
+      [
+        "CAA",
+        [
+          19.2,
+          13.7,
+          24.87
+        ],
+        [
+          18.16
+        ],
+        [
+          22.22
+        ]
+      ],
+      [
+        "CIRA port",
+        [
+          29.66,
+          18.03,
+          41.11
+        ],
+        [
+          22.05,
+          13.49,
+          30.9
+        ],
+        [
+          24.65,
+          15.45,
+          33.64
+        ]
+      ],
+      [
+        "FastV-sel",
+        [
+          25.7,
+          17.86,
+          34.23
+        ],
+        [
+          9.19
+        ],
+        [
+          14.84
+        ]
+      ],
+      [
+        "PGD-vis",
+        [
+          25.65,
+          19.73,
+          31.19
+        ],
+        [
+          16.79
+        ],
+        [
+          20.03
+        ]
+      ]
+    ]
+  },
+  "budget_spatial": {
+    "source": "results/exp13_budget_gqa/metrics_exp13a.json",
+    "budgets": [
+      144,
+      96,
+      64
+    ],
+    "series": {
+      "cira": [
+        [
+          2.6171,
+          1.5499,
+          3.7418
+        ],
+        [
+          3.4444,
+          2.1899,
+          4.6556
+        ],
+        [
+          4.6167,
+          3.1354,
+          6.0992
+        ]
+      ],
+      "pgd_vis_eps4": [
+        [
+          0.6408,
+          -0.2536,
+          1.564
+        ],
+        [
+          2.1429,
+          1.0219,
+          3.2574
+        ],
+        [
+          3.0809,
+          1.8667,
+          4.4293
+        ]
+      ],
+      "gauss_sigma32": [
+        [
+          -0.1043,
+          -0.8664,
+          0.6769
+        ],
+        [
+          2.1905,
+          1.05,
+          3.3123
+        ],
+        [
+          2.1236,
+          0.7944,
+          3.4966
+        ]
+      ]
+    }
+  }
+}

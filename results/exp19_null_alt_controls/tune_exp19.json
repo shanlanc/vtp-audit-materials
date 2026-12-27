@@ -1,0 +1,73 @@
+{
+  "n_tune_target": 20,
+  "n_tune_used": 20,
+  "n_tune_skipped_empty_rnd": 0,
+  "selected": {
+    "w_feat": 1.0,
+    "eps_255": 8,
+    "eps": 0.03137254901960784,
+    "n_items": 20,
+    "mean_keep_gap_RND_minus_ATK": 0.3917948717948717,
+    "mean_d_ATK": 34.25,
+    "mean_d_ALT": 33.52,
+    "swap_rel_gap": 0.021313868613138595,
+    "full_model_unchanged_rate": 0.8,
+    "ok_a_keep_gap_ge_0p25": true,
+    "ok_b_swap_gap_le_10pct": true,
+    "ok_c_full_unchanged_ge_80pct": true,
+    "pass": true,
+    "elapsed_s": 76.35757303237915
+  },
+  "attack_ready": true,
+  "trials": [
+    {
+      "w_feat": 1.0,
+      "eps_255": 2,
+      "eps": 0.00784313725490196,
+      "n_items": 20,
+      "mean_keep_gap_RND_minus_ATK": 0.3456410256410257,
+      "mean_d_ATK": 31.8,
+      "mean_d_ALT": 31.950000000000006,
+      "swap_rel_gap": 0.00471698113207565,
+      "full_model_unchanged_rate": 0.75,
+      "ok_a_keep_gap_ge_0p25": true,
+      "ok_b_swap_gap_le_10pct": true,
+      "ok_c_full_unchanged_ge_80pct": false,
+      "pass": false,
+      "elapsed_s": 75.36244177818298
+    },
+    {
+      "w_feat": 1.0,
+      "eps_255": 4,
+      "eps": 0.01568627450980392,
+      "n_items": 20,
+      "mean_keep_gap_RND_minus_ATK": 0.3635897435897436,
+      "mean_d_ATK": 31.7,
+      "mean_d_ALT": 31.850000000000005,
+      "swap_rel_gap": 0.00473186119873835,
+      "full_model_unchanged_rate": 0.65,
+      "ok_a_keep_gap_ge_0p25": true,
+      "ok_b_swap_gap_le_10pct": true,
+      "ok_c_full_unchanged_ge_80pct": false,
+      "pass": false,
+      "elapsed_s": 74.31111192703247
+    },
+    {
+      "w_feat": 1.0,
+      "eps_255": 8,
+      "eps": 0.03137254901960784,
+      "n_items": 20,
+      "mean_keep_gap_RND_minus_ATK": 0.3917948717948717,
+      "mean_d_ATK": 34.25,
+      "mean_d_ALT": 33.52,
+      "swap_rel_gap": 0.021313868613138595,
+      "full_model_unchanged_rate": 0.8,
+      "ok_a_keep_gap_ge_0p25": true,
+      "ok_b_swap_gap_le_10pct": true,
+      "ok_c_full_unchanged_ge_80pct": true,
+      "pass": true,
+      "elapsed_s": 76.35757303237915
+    }
+  ],
+  "elapsed_s": 232.76955604553223
+}

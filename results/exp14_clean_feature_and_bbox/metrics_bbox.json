@@ -1,0 +1,1709 @@
+{
+  "results": {
+    "cira|eligible": {
+      "base": {
+        "est": 34.28846375682898,
+        "lo": 32.071998833833824,
+        "hi": 36.37345575428602,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 24.203977601341066,
+        "lo": 22.20405250996372,
+        "hi": 26.117261246469642,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 25.554706720115675,
+        "lo": 24.014435068319433,
+        "hi": 27.05275495666751,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": -1.3507291187746084,
+        "lo": -2.5446579719779736,
+        "hi": -0.2533349945110208,
+        "b": 992,
+        "b_over_B": 0.992,
+        "p": 0.9920079920079921,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "cira|CSF": {
+      "base": {
+        "est": 29.763743033793798,
+        "lo": 24.809535102784185,
+        "hi": 35.06196487625228,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 85,
+        "n_images": 73,
+        "U": 85,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 8.042265886824175,
+        "lo": 5.405364244739177,
+        "hi": 11.50993192289399,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 85,
+        "n_images": 73,
+        "U": 85,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 13.60737078633307,
+        "lo": 11.242305571128966,
+        "hi": 16.18757675000246,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 85,
+        "n_images": 73,
+        "U": 85,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": -5.565104899508894,
+        "lo": -8.553881730036833,
+        "hi": -2.136338433223839,
+        "b": 999,
+        "b_over_B": 0.999,
+        "p": 0.999000999000999,
+        "valid": 1000,
+        "n_items": 85,
+        "n_images": 73,
+        "U": 85,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "cira|INH": {
+      "base": {
+        "est": 47.36492113261183,
+        "lo": 35.15374182107095,
+        "hi": 62.227458079475696,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 19,
+        "n_images": 19,
+        "U": 19,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 22.21206941187754,
+        "lo": 11.767867489668795,
+        "hi": 32.946668807927296,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 19,
+        "n_images": 19,
+        "U": 19,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 28.968725783960483,
+        "lo": 18.65935017244463,
+        "hi": 39.90210734263695,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 19,
+        "n_images": 19,
+        "U": 19,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": -6.756656372082948,
+        "lo": -16.862279619279896,
+        "hi": -0.259484150804331,
+        "b": 983,
+        "b_over_B": 0.983,
+        "p": 0.983016983016983,
+        "valid": 1000,
+        "n_items": 19,
+        "n_images": 19,
+        "U": 19,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "cira|CSR": {
+      "base": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "b": 651,
+        "b_over_B": 0.651,
+        "p": 0.6513486513486514,
+        "valid": 651,
+        "n_items": 1,
+        "n_images": 1,
+        "U": 1,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "b": 651,
+        "b_over_B": 0.651,
+        "p": 0.6513486513486514,
+        "valid": 651,
+        "n_items": 1,
+        "n_images": 1,
+        "U": 1,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "b": 651,
+        "b_over_B": 0.651,
+        "p": 0.6513486513486514,
+        "valid": 651,
+        "n_items": 1,
+        "n_images": 1,
+        "U": 1,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "b": 651,
+        "b_over_B": 0.651,
+        "p": 0.6513486513486514,
+        "valid": 651,
+        "n_items": 1,
+        "n_images": 1,
+        "U": 1,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "cira|ROB": {
+      "base": {
+        "est": 34.70929594219922,
+        "lo": 32.36188920072297,
+        "hi": 36.91245793098856,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 405,
+        "n_images": 259,
+        "U": 405,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 27.749152240686957,
+        "lo": 25.730506665445965,
+        "hi": 29.740781319088793,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 405,
+        "n_images": 259,
+        "U": 405,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 27.965106470433177,
+        "lo": 26.40524739874161,
+        "hi": 29.450716811772853,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 405,
+        "n_images": 259,
+        "U": 405,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": -0.2159542297462184,
+        "lo": -1.3071672647538166,
+        "hi": 0.8643613585567239,
+        "b": 668,
+        "b_over_B": 0.668,
+        "p": 0.6683316683316683,
+        "valid": 1000,
+        "n_items": 405,
+        "n_images": 259,
+        "U": 405,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "gauss_sigma32_cc|eligible": {
+      "base": {
+        "est": 34.28846375682898,
+        "lo": 32.071998833833824,
+        "hi": 36.37345575428602,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 31.2411337665046,
+        "lo": 28.981296660087587,
+        "hi": 33.52694364790606,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 29.305474691279155,
+        "lo": 27.728814672022676,
+        "hi": 31.0080711306808,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": 1.9356590752254506,
+        "lo": 0.9499300130551164,
+        "hi": 2.9347232979946805,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "gauss_sigma32_cc|CSF": {
+      "base": {
+        "est": 29.00929816462015,
+        "lo": 22.91828646188349,
+        "hi": 35.8056174929668,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 58,
+        "n_images": 51,
+        "U": 58,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 18.438157869745613,
+        "lo": 13.649537484408905,
+        "hi": 23.503267687817523,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 58,
+        "n_images": 51,
+        "U": 58,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 20.801716376776437,
+        "lo": 16.440793658034934,
+        "hi": 25.366227686357878,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 58,
+        "n_images": 51,
+        "U": 58,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": -2.3635585070308274,
+        "lo": -3.7750787337928498,
+        "hi": -0.9332788390789347,
+        "b": 998,
+        "b_over_B": 0.998,
+        "p": 0.998001998001998,
+        "valid": 1000,
+        "n_items": 58,
+        "n_images": 51,
+        "U": 58,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "gauss_sigma32_cc|INH": {
+      "base": {
+        "est": 47.73887947800992,
+        "lo": 34.387388063823465,
+        "hi": 61.0360137085137,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 23,
+        "n_images": 23,
+        "U": 23,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 30.85168454733672,
+        "lo": 18.039148187122493,
+        "hi": 45.69700659189295,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 23,
+        "n_images": 23,
+        "U": 23,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 34.019009975531716,
+        "lo": 24.707157911011294,
+        "hi": 44.6956228956229,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 23,
+        "n_images": 23,
+        "U": 23,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": -3.167325428194993,
+        "lo": -10.481847355543009,
+        "hi": 4.402847381376794,
+        "b": 782,
+        "b_over_B": 0.782,
+        "p": 0.7822177822177823,
+        "valid": 1000,
+        "n_items": 23,
+        "n_images": 23,
+        "U": 23,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "gauss_sigma32_cc|ROB": {
+      "base": {
+        "est": 34.281079241120246,
+        "lo": 32.0455183863047,
+        "hi": 36.54928601105713,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 429,
+        "n_images": 265,
+        "U": 429,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 32.9929517945999,
+        "lo": 30.648193495087988,
+        "hi": 35.21482366863005,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 429,
+        "n_images": 265,
+        "U": 429,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 30.202459937673904,
+        "lo": 28.478569716100427,
+        "hi": 31.966051895983824,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 429,
+        "n_images": 265,
+        "U": 429,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": 2.790491856925997,
+        "lo": 1.6577470383741848,
+        "hi": 3.8830222742123097,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 429,
+        "n_images": 265,
+        "U": 429,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "pgd_vis_eps4_cc|eligible": {
+      "base": {
+        "est": 34.28846375682898,
+        "lo": 32.071998833833824,
+        "hi": 36.37345575428602,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 29.227718819149977,
+        "lo": 27.090824217913404,
+        "hi": 31.268576344177585,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 27.63354315952053,
+        "lo": 26.22559450685483,
+        "hi": 28.98046749375313,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": 1.5941756596294439,
+        "lo": 0.2794957243644883,
+        "hi": 2.9614128040856387,
+        "b": 9,
+        "b_over_B": 0.009,
+        "p": 0.00999000999000999,
+        "valid": 1000,
+        "n_items": 510,
+        "n_images": 283,
+        "U": 510,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "pgd_vis_eps4_cc|CSF": {
+      "base": {
+        "est": 30.414882182488267,
+        "lo": 24.210959680589152,
+        "hi": 36.81088709469941,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 68,
+        "n_images": 64,
+        "U": 68,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 18.313686339123812,
+        "lo": 13.854340033754639,
+        "hi": 23.46541686616351,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 68,
+        "n_images": 64,
+        "U": 68,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 21.288243320246384,
+        "lo": 17.55043505317871,
+        "hi": 25.34891743239993,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 68,
+        "n_images": 64,
+        "U": 68,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": -2.974556981122572,
+        "lo": -5.296334564419323,
+        "hi": -0.4529051963461769,
+        "b": 987,
+        "b_over_B": 0.987,
+        "p": 0.987012987012987,
+        "valid": 1000,
+        "n_items": 68,
+        "n_images": 64,
+        "U": 68,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "pgd_vis_eps4_cc|INH": {
+      "base": {
+        "est": 37.69912618070955,
+        "lo": 33.305245653411646,
+        "hi": 42.42768379249206,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 122,
+        "n_images": 99,
+        "U": 122,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 30.567239357571495,
+        "lo": 25.98906397401445,
+        "hi": 35.653472625006664,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 122,
+        "n_images": 99,
+        "U": 122,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 28.962085458536418,
+        "lo": 26.1273666032029,
+        "hi": 32.169077972128875,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 122,
+        "n_images": 99,
+        "U": 122,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": 1.6051538990350764,
+        "lo": -1.7316220262244162,
+        "hi": 5.055586005789267,
+        "b": 186,
+        "b_over_B": 0.186,
+        "p": 0.18681318681318682,
+        "valid": 1000,
+        "n_items": 122,
+        "n_images": 99,
+        "U": 122,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "pgd_vis_eps4_cc|CSR": {
+      "base": {
+        "est": 49.50537634408603,
+        "lo": 24.018279569892474,
+        "hi": 75.0,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 998,
+        "n_items": 5,
+        "n_images": 5,
+        "U": 5,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 47.61505376344086,
+        "lo": 19.469534050179213,
+        "hi": 75.0,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 998,
+        "n_items": 5,
+        "n_images": 5,
+        "U": 5,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 40.37290322580645,
+        "lo": 19.032258064516128,
+        "hi": 70.0,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 998,
+        "n_items": 5,
+        "n_images": 5,
+        "U": 5,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": 7.242150537634409,
+        "lo": -2.1570107526881723,
+        "hi": 22.499999999999996,
+        "b": 149,
+        "b_over_B": 0.149,
+        "p": 0.14985014985014986,
+        "valid": 998,
+        "n_items": 5,
+        "n_images": 5,
+        "U": 5,
+        "n_total": 722,
+        "images_total": 300
+      }
+    },
+    "pgd_vis_eps4_cc|ROB": {
+      "base": {
+        "est": 33.56217222795741,
+        "lo": 31.065603653952994,
+        "hi": 36.207373485739204,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 315,
+        "n_images": 214,
+        "U": 315,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real": {
+        "est": 30.773103035762364,
+        "lo": 28.389887234047276,
+        "hi": 33.399506321996384,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 315,
+        "n_images": 214,
+        "U": 315,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "null": {
+        "est": 28.286563566692838,
+        "lo": 26.576424625795102,
+        "hi": 30.045422488638884,
+        "b": 0,
+        "b_over_B": 0.0,
+        "p": 0.000999000999000999,
+        "valid": 1000,
+        "n_items": 315,
+        "n_images": 214,
+        "U": 315,
+        "n_total": 722,
+        "images_total": 300
+      },
+      "real - null": {
+        "est": 2.486539469069523,
+        "lo": 0.910076257866415,
+        "hi": 4.14866116823672,
+        "b": 1,
+        "b_over_B": 0.001,
+        "p": 0.001998001998001998,
+        "valid": 1000,
+        "n_items": 315,
+        "n_images": 214,
+        "U": 315,
+        "n_total": 722,
+        "images_total": 300
+      }
+    }
+  },
+  "missing": [
+    {
+      "key": "COCO_val2014_000000310196.jpg|1",
+      "name": "snowboard",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000310196.jpg|5",
+      "name": "skis",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000429109.jpg|17",
+      "name": "car",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000211674.jpg|21",
+      "name": "potted plant",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000283412.jpg|33",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000461331.jpg|45",
+      "name": "toaster",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000353180.jpg|67",
+      "name": "backpack",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000239444.jpg|75",
+      "name": "dining table",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000482476.jpg|99",
+      "name": "remote",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000381895.jpg|119",
+      "name": "bear",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000336872.jpg|123",
+      "name": "spoon",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000218224.jpg|145",
+      "name": "truck",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000218224.jpg|149",
+      "name": "car",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000421455.jpg|171",
+      "name": "truck",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000288639.jpg|179",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000063953.jpg|189",
+      "name": "bicycle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000526321.jpg|197",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000553165.jpg|207",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000553165.jpg|209",
+      "name": "boat",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000170517.jpg|215",
+      "name": "car",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000574057.jpg|241",
+      "name": "car",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000574057.jpg|243",
+      "name": "train",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000424792.jpg|277",
+      "name": "couch",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000424792.jpg|279",
+      "name": "chair",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000329717.jpg|287",
+      "name": "handbag",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000480122.jpg|297",
+      "name": "spoon",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000515904.jpg|303",
+      "name": "sink",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000437347.jpg|311",
+      "name": "sports ball",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000538236.jpg|321",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000236865.jpg|327",
+      "name": "orange",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000217397.jpg|335",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000054025.jpg|343",
+      "name": "traffic light",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000084447.jpg|353",
+      "name": "bicycle",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000192660.jpg|355",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000192660.jpg|357",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000354088.jpg|369",
+      "name": "car",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000354088.jpg|371",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000456552.jpg|381",
+      "name": "bench",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000350898.jpg|385",
+      "name": "spoon",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000021645.jpg|397",
+      "name": "backpack",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000021645.jpg|399",
+      "name": "clock",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000528905.jpg|407",
+      "name": "frisbee",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000564336.jpg|435",
+      "name": "truck",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000231589.jpg|443",
+      "name": "couch",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000465275.jpg|447",
+      "name": "clock",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000083275.jpg|455",
+      "name": "sports ball",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000406403.jpg|457",
+      "name": "snowboard",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000332625.jpg|473",
+      "name": "airplane",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000199764.jpg|499",
+      "name": "backpack",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000148766.jpg|507",
+      "name": "bowl",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000175506.jpg|513",
+      "name": "orange",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000353096.jpg|519",
+      "name": "mouse",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000353096.jpg|521",
+      "name": "laptop",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000013348.jpg|543",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000190185.jpg|553",
+      "name": "dog",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000557016.jpg|591",
+      "name": "bicycle",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000105732.jpg|595",
+      "name": "backpack",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000374061.jpg|619",
+      "name": "couch",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000572075.jpg|631",
+      "name": "bowl",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000387098.jpg|641",
+      "name": "remote",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000204360.jpg|655",
+      "name": "traffic light",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000370900.jpg|673",
+      "name": "tie",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000370900.jpg|675",
+      "name": "bear",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000366141.jpg|695",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000032610.jpg|705",
+      "name": "bench",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000226097.jpg|719",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000538054.jpg|725",
+      "name": "handbag",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000044520.jpg|759",
+      "name": "train",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000518177.jpg|763",
+      "name": "toaster",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000518177.jpg|765",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000203479.jpg|773",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000551881.jpg|779",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000007795.jpg|787",
+      "name": "clock",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000007795.jpg|791",
+      "name": "remote",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000147289.jpg|803",
+      "name": "stop sign",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000183757.jpg|811",
+      "name": "boat",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000327532.jpg|827",
+      "name": "sports ball",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000443240.jpg|843",
+      "name": "chair",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000288042.jpg|847",
+      "name": "truck",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000288042.jpg|849",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000208028.jpg|863",
+      "name": "laptop",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000467176.jpg|881",
+      "name": "couch",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000087435.jpg|885",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000430052.jpg|903",
+      "name": "bird",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000430052.jpg|905",
+      "name": "bottle",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000551908.jpg|923",
+      "name": "bed",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000327771.jpg|935",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000280734.jpg|941",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000111817.jpg|943",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000111817.jpg|945",
+      "name": "cup",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000419453.jpg|965",
+      "name": "umbrella",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000358255.jpg|969",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000178078.jpg|977",
+      "name": "bicycle",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000460931.jpg|989",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000506483.jpg|991",
+      "name": "backpack",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000189694.jpg|1003",
+      "name": "sink",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000189694.jpg|1007",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000273450.jpg|1011",
+      "name": "orange",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000205206.jpg|1049",
+      "name": "car",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000278771.jpg|1065",
+      "name": "sports ball",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000124629.jpg|1083",
+      "name": "sports ball",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000124629.jpg|1085",
+      "name": "tennis racket",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000199959.jpg|1093",
+      "name": "backpack",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000316700.jpg|1101",
+      "name": "broccoli",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000040361.jpg|1107",
+      "name": "sports ball",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000040361.jpg|1109",
+      "name": "baseball bat",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000378873.jpg|1113",
+      "name": "bowl",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000246145.jpg|1139",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000275863.jpg|1159",
+      "name": "chair",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000327038.jpg|1167",
+      "name": "spoon",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000513136.jpg|1173",
+      "name": "cup",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000184338.jpg|1179",
+      "name": "bed",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000184338.jpg|1181",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000498100.jpg|1191",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000498100.jpg|1193",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000377879.jpg|1223",
+      "name": "bed",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000377401.jpg|1225",
+      "name": "truck",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000049473.jpg|1235",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000383185.jpg|1247",
+      "name": "bowl",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000388983.jpg|1249",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000388983.jpg|1251",
+      "name": "bowl",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000244455.jpg|1271",
+      "name": "bicycle",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000098493.jpg|1279",
+      "name": "truck",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000201148.jpg|1287",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000307166.jpg|1295",
+      "name": "oven",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000313034.jpg|1297",
+      "name": "clock",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000355342.jpg|1305",
+      "name": "orange",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000333237.jpg|1313",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000526368.jpg|1317",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000299074.jpg|1335",
+      "name": "cell phone",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000120648.jpg|1339",
+      "name": "handbag",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000120648.jpg|1343",
+      "name": "suitcase",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000115636.jpg|1367",
+      "name": "cow",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000037900.jpg|1377",
+      "name": "handbag",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000123017.jpg|1389",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000316237.jpg|1397",
+      "name": "cell phone",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000511341.jpg|1407",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000511341.jpg|1409",
+      "name": "handbag",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000200583.jpg|1413",
+      "name": "boat",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000200583.jpg|1415",
+      "name": "bench",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000100215.jpg|1427",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000407386.jpg|1445",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000039516.jpg|1449",
+      "name": "orange",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000391735.jpg|1465",
+      "name": "traffic light",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000391735.jpg|1467",
+      "name": "toothbrush",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000023731.jpg|1507",
+      "name": "clock",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000524979.jpg|1529",
+      "name": "sports ball",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000070813.jpg|1535",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000318209.jpg|1539",
+      "name": "fork",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000318209.jpg|1541",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000016775.jpg|1543",
+      "name": "bird",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000015338.jpg|1551",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000015338.jpg|1553",
+      "name": "sports ball",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000408757.jpg|1561",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000408757.jpg|1565",
+      "name": "umbrella",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000468169.jpg|1581",
+      "name": "bench",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000485485.jpg|1591",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000259755.jpg|1643",
+      "name": "sports ball",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000199122.jpg|1655",
+      "name": "sports ball",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000442809.jpg|1657",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000442809.jpg|1661",
+      "name": "cup",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000482829.jpg|1665",
+      "name": "sports ball",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000097994.jpg|1673",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000246999.jpg|1675",
+      "name": "tv",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000246999.jpg|1677",
+      "name": "clock",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000354976.jpg|1717",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000354976.jpg|1719",
+      "name": "clock",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000473199.jpg|1723",
+      "name": "person",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000473199.jpg|1725",
+      "name": "handbag",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000311759.jpg|1729",
+      "name": "backpack",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000311759.jpg|1733",
+      "name": "bear",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000246199.jpg|1751",
+      "name": "dining table",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000346707.jpg|1761",
+      "name": "bowl",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000346707.jpg|1763",
+      "name": "person",
+      "cause": "no matching box"
+    },
+    {
+      "key": "COCO_val2014_000000501898.jpg|1767",
+      "name": "sports ball",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000001171.jpg|1789",
+      "name": "truck",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000001171.jpg|1793",
+      "name": "car",
+      "cause": "no patch centre in visible box"
+    },
+    {
+      "key": "COCO_val2014_000000100238.jpg|1797",
+      "name": "bottle",
+      "cause": "no patch centre in visible box"
+    }
+  ],
+  "matched_questions": 722
+}

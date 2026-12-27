@@ -1,0 +1,10 @@
+# Preserve exact byte-for-byte line endings for SHA-256 verified files across all platforms
+preregistrations/** -text
+code/exp13_budget_gqa/exp13a_null_spatial_budget.py -text
+code/exp13_budget_gqa/exp13b_prepare_gqa.py -text
+code/exp19_null_alt_controls/exp19_core.py -text
+code/exp19_null_alt_controls/exp19_analyze.py -text
+code/exp20_eligibility/run_exp20.py -text
+code/exp20_eligibility/exp20_analyze.py -text
+code/exp21_cira_paper_and_port/run_exp21.py -text
+code/exp21_cira_paper_and_port/exp21_analyze.py -text

@@ -1,0 +1,11 @@
+{
+  "round": 10,
+  "cira_repository": "https://github.com/RainNight11/CIRA",
+  "cira_license": "Apache-2.0",
+  "cira_commit_round10": "993eb9e5e5aaaf45b6a862da3c1032ffb0be03c4",
+  "cira_commit_rounds1_to_5": "629b9d5",
+  "clip_model": "openai/clip-vit-large-patch14-336",
+  "clip_rev_in_locked_script": "main",
+  "clip_rev_resolved_commit": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+  "interactions_file": "results/exp21_cira_paper_and_port/interactions_exp21.json"
+}

@@ -1,0 +1,45 @@
+{
+  "release_config_replay": [
+    {
+      "image": "COCO_val2014_000000310196.jpg",
+      "loss_new": 0.3902345895767212,
+      "loss_archived": 0.39502787590026855,
+      "excluded_new": 0.9583333333333334,
+      "excluded_archived": 0.9861111111111112,
+      "mean_abs_diff": 0.011293080635368824
+    },
+    {
+      "image": "COCO_val2014_000000210789.jpg",
+      "loss_new": 0.28847450017929077,
+      "loss_archived": 0.29385361075401306,
+      "excluded_new": 0.9097222222222222,
+      "excluded_archived": 0.9375,
+      "mean_abs_diff": 0.009946952573955059
+    },
+    {
+      "image": "COCO_val2014_000000429109.jpg",
+      "loss_new": 0.33803802728652954,
+      "loss_archived": 0.32258862257003784,
+      "excluded_new": 0.9444444444444444,
+      "excluded_archived": 0.9166666666666666,
+      "mean_abs_diff": 0.010143281891942024
+    },
+    {
+      "image": "COCO_val2014_000000211674.jpg",
+      "loss_new": 0.3563719093799591,
+      "loss_archived": 0.37805670499801636,
+      "excluded_new": 0.9166666666666666,
+      "excluded_archived": 0.9375,
+      "mean_abs_diff": 0.009968362748622894
+    },
+    {
+      "image": "COCO_val2014_000000458338.jpg",
+      "loss_new": 0.33028218150138855,
+      "loss_archived": 0.382047176361084,
+      "excluded_new": 0.9652777777777778,
+      "excluded_archived": 0.9652777777777778,
+      "mean_abs_diff": 0.010638698935508728
+    }
+  ],
+  "relative_loss_gap": 0.03848147637179966
+}
